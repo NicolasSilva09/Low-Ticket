@@ -48,9 +48,17 @@
 
   --popover-border: 0 0% 91%;
 
-  --primary: 217 85% 50%;
+  --primary: 214 85% 50%;
 
   --primary-foreground: 0 0% 100%;
+
+  --cta-orange: 24 100% 51%;
+
+  --cta-orange-foreground: 0 0% 100%;
+
+  --success-green: 142 71% 45%;
+
+  --success-green-foreground: 0 0% 100%;
 
   --secondary: 0 0% 92%;
 
@@ -120,6 +128,14 @@
   /* Fallback for older browsers */
   --destructive-border: hsl(var(--destructive));
   --destructive-border: hsl(from hsl(var(--destructive)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+
+  /* Fallback for older browsers */
+  --cta-orange-border: hsl(var(--cta-orange));
+  --cta-orange-border: hsl(from hsl(var(--cta-orange)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+
+  /* Fallback for older browsers */
+  --success-green-border: hsl(var(--success-green));
+  --success-green-border: hsl(from hsl(var(--success-green)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
 }
 
 .dark {
@@ -166,9 +182,17 @@
 
   --popover-border: 0 0% 19%;
 
-  --primary: 217 85% 50%;
+  --primary: 214 85% 50%;
 
   --primary-foreground: 0 0% 100%;
+
+  --cta-orange: 24 100% 51%;
+
+  --cta-orange-foreground: 0 0% 100%;
+
+  --success-green: 142 71% 45%;
+
+  --success-green-foreground: 0 0% 100%;
 
   --secondary: 0 0% 18%;
 
@@ -230,6 +254,14 @@
   /* Fallback for older browsers */
   --destructive-border: hsl(var(--destructive));
   --destructive-border: hsl(from hsl(var(--destructive)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+
+  /* Fallback for older browsers */
+  --cta-orange-border: hsl(var(--cta-orange));
+  --cta-orange-border: hsl(from hsl(var(--cta-orange)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+
+  /* Fallback for older browsers */
+  --success-green-border: hsl(var(--success-green));
+  --success-green-border: hsl(from hsl(var(--success-green)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
 }
 
 @layer base {
