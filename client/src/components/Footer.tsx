@@ -1,11 +1,11 @@
 export default function Footer() {
   return (
-    <footer className="py-8 bg-foreground text-background">
+    <footer className="py-8 bg-card border-t border-border">
       <div className="max-w-6xl mx-auto px-6 text-center">
-        <p className="text-sm" data-testid="text-footer-copyright">
+        <p className="text-sm text-muted-foreground" data-testid="text-footer-copyright">
           © 2025 51 Métodos de Musculação. Todos os direitos reservados.
         </p>
-        <div className="mt-4 flex items-center justify-center gap-6 text-sm">
+        <div className="mt-4 flex items-center justify-center gap-6 text-sm text-muted-foreground">
           <a 
             href="#termos" 
             className="hover:text-primary transition-colors"

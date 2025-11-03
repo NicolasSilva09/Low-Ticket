@@ -3,7 +3,7 @@ import { Badge } from "@/components/ui/badge";
 
 export default function GuaranteeSection() {
   return (
-    <section className="py-16 bg-success-green/10">
+    <section className="py-16 bg-success-green/20 border-y border-success-green/30">
       <div className="max-w-4xl mx-auto px-6 text-center">
         <div className="flex items-center justify-center gap-4 mb-4">
           <Shield className="w-12 h-12 text-success-green" />

@@ -4,49 +4,49 @@
 
 /* LIGHT MODE */
 :root {
-  --button-outline: rgba(0,0,0, .10);
-  --badge-outline: rgba(0,0,0, .05);
+  --button-outline: rgba(255,255,255, .10);
+  --badge-outline: rgba(255,255,255, .05);
 
   /* Automatic computation of border around primary / danger buttons */
-  --opaque-button-border-intensity: -8; /* In terms of percentages */
+  --opaque-button-border-intensity: 9; /* In terms of percentages */
 
   /* Backgrounds applied on top of other backgrounds when hovered/active */
-  --elevate-1: rgba(0,0,0, .03);
-  --elevate-2: rgba(0,0,0, .08);
+  --elevate-1: rgba(255,255,255, .04);
+  --elevate-2: rgba(255,255,255, .09);
 
-  --background: 0 0% 97%;
+  --background: 0 0% 6%;
 
-  --foreground: 0 0% 20%;
+  --foreground: 0 0% 96%;
 
-  --border: 0 0% 88%;
+  --border: 0 0% 18%;
 
-  --card: 0 0% 100%;
+  --card: 0 0% 10%;
 
-  --card-foreground: 0 0% 20%;
+  --card-foreground: 0 0% 96%;
 
-  --card-border: 0 0% 93%;
+  --card-border: 0 0% 14%;
 
-  --sidebar: 0 0% 95%;
+  --sidebar: 0 0% 8%;
 
-  --sidebar-foreground: 0 0% 20%;
+  --sidebar-foreground: 0 0% 96%;
 
-  --sidebar-border: 0 0% 90%;
+  --sidebar-border: 0 0% 16%;
 
   --sidebar-primary: 217 85% 50%;
 
   --sidebar-primary-foreground: 0 0% 100%;
 
-  --sidebar-accent: 24 100% 92%;
+  --sidebar-accent: 24 100% 14%;
 
-  --sidebar-accent-foreground: 0 0% 20%;
+  --sidebar-accent-foreground: 0 0% 96%;
 
   --sidebar-ring: 217 85% 50%;
 
-  --popover: 0 0% 98%;
+  --popover: 0 0% 10%;
 
-  --popover-foreground: 0 0% 20%;
+  --popover-foreground: 0 0% 96%;
 
-  --popover-border: 0 0% 91%;
+  --popover-border: 0 0% 18%;
 
   --primary: 214 85% 50%;
 
@@ -60,23 +60,23 @@
 
   --success-green-foreground: 0 0% 100%;
 
-  --secondary: 0 0% 92%;
+  --secondary: 0 0% 16%;
 
-  --secondary-foreground: 0 0% 20%;
+  --secondary-foreground: 0 0% 96%;
 
-  --muted: 0 0% 94%;
+  --muted: 0 0% 12%;
 
-  --muted-foreground: 0 0% 40%;
+  --muted-foreground: 0 0% 65%;
 
-  --accent: 24 100% 95%;
+  --accent: 24 100% 14%;
 
-  --accent-foreground: 0 0% 20%;
+  --accent-foreground: 0 0% 96%;
 
   --destructive: 0 84% 60%;
 
   --destructive-foreground: 0 0% 100%;
 
-  --input: 0 0% 80%;
+  --input: 0 0% 22%;
   --ring: 217 85% 50%;
   --chart-1: 217 85% 45%;
   --chart-2: 24 100% 50%;
