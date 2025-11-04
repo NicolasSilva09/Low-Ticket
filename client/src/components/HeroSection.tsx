@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import heroImage from "@assets/generated_images/Hero_fitness_training_background_ffae90ff.png";
+import { Play } from "lucide-react";
 
 interface HeroSectionProps {
   onCTAClick: () => void;
@@ -7,48 +7,46 @@ interface HeroSectionProps {
 
 export default function HeroSection({ onCTAClick }: HeroSectionProps) {
   return (
-    <section className="relative h-screen flex items-center justify-center overflow-hidden">
-      <div 
-        className="absolute inset-0 bg-cover bg-center"
-        style={{ backgroundImage: `url(${heroImage})` }}
-      >
-        <div className="absolute inset-0 bg-gradient-to-b from-black/50 via-black/40 to-black/70" />
-      </div>
-      
-      <div className="relative z-10 max-w-4xl mx-auto px-6 text-center text-white">
+    <section className="relative py-20 bg-background">
+      <div className="max-w-5xl mx-auto px-6">
         <h1 
-          className="text-5xl md:text-6xl font-bold mb-6 leading-tight"
+          className="text-4xl md:text-5xl font-bold mb-6 text-center text-foreground leading-tight"
           style={{ fontFamily: 'Poppins, sans-serif' }}
           data-testid="text-hero-title"
         >
           51 Métodos de Musculação para Transformar Seu Corpo
         </h1>
         
+        <div className="relative aspect-video bg-card rounded-lg overflow-hidden mb-8 border border-border group cursor-pointer hover-elevate" data-testid="video-hero">
+          <div className="absolute inset-0 bg-gradient-to-br from-primary/20 to-cta-orange/20 flex items-center justify-center">
+            <div className="w-20 h-20 rounded-full bg-cta-orange/90 flex items-center justify-center group-hover:scale-110 transition-transform">
+              <Play className="w-10 h-10 text-white ml-1" fill="white" />
+            </div>
+          </div>
+          <div className="absolute bottom-4 left-4 right-4">
+            <p className="text-white text-sm bg-black/60 backdrop-blur-sm rounded px-3 py-2">
+              Descubra os 51 melhores métodos de treino usados por profissionais
+            </p>
+          </div>
+        </div>
+        
         <p 
-          className="text-xl md:text-2xl mb-8 text-white/90 font-medium"
+          className="text-xl md:text-2xl mb-8 text-center text-muted-foreground font-medium"
           data-testid="text-hero-subtitle"
         >
-          Treine de forma eficiente e segura, em casa ou na academia — acesso imediato.
+          Transforme seu corpo e sua performance com o método certo. Escolha seu plano e comece hoje com acesso imediato.
         </p>
         
-        <Button
-          size="lg"
-          className="bg-cta-orange hover:bg-cta-orange text-cta-orange-foreground px-12 py-6 text-lg font-semibold uppercase tracking-wide shadow-xl hover-elevate active-elevate-2"
-          onClick={onCTAClick}
-          data-testid="button-hero-cta"
-        >
-          Quero Meu Guia Agora — R$29
-        </Button>
-        
-        <p className="mt-6 text-sm text-white/80" data-testid="text-hero-trust">
-          Acesso imediato • PDF + Vídeos
-        </p>
-      </div>
-      
-      <div className="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
-        <svg className="w-6 h-6 text-white/60" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
-        </svg>
+        <div className="flex justify-center">
+          <Button
+            size="lg"
+            className="bg-cta-orange hover:bg-cta-orange text-cta-orange-foreground px-12 py-6 text-lg font-semibold uppercase tracking-wide shadow-xl hover-elevate active-elevate-2"
+            onClick={onCTAClick}
+            data-testid="button-hero-cta"
+          >
+            Ver Planos Disponíveis
+          </Button>
+        </div>
       </div>
     </section>
   );

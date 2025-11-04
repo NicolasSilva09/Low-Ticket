@@ -8,16 +8,24 @@ import {
 export default function FAQSection() {
   const faqs = [
     {
-      question: "Preciso de equipamentos?",
-      answer: "Não. Os métodos incluem opções para treinar em casa sem equipamentos e também variações para quem tem acesso à academia."
+      question: "Preciso ter experiência em musculação para aplicar os métodos?",
+      answer: "Não! O programa é desenvolvido para todos os níveis, do iniciante ao avançado. Cada método vem com explicações detalhadas e progressões adequadas ao seu nível."
     },
     {
-      question: "É seguro para iniciantes?",
-      answer: "Sim. O guia inclui métodos para todos os níveis, desde iniciantes até avançados, com progressões claras e seguras."
+      question: "O acesso é vitalício?",
+      answer: "Sim! Você paga uma única vez e tem acesso para sempre ao conteúdo, incluindo todas as atualizações futuras (especialmente no Plano Premium)."
     },
     {
-      question: "Quanto tempo até ver resultado?",
-      answer: "Depende da sua dedicação e consistência, mas com os métodos corretos aplicados regularmente, você verá mudanças visíveis em poucas semanas."
+      question: "Posso fazer os treinos em casa?",
+      answer: "Com certeza! Os métodos incluem opções para treinar em casa sem equipamentos e também variações para quem tem acesso à academia."
+    },
+    {
+      question: "O conteúdo serve para mulheres também?",
+      answer: "Sim! Os métodos de musculação funcionam igualmente para homens e mulheres. A diferença está apenas na intensidade e objetivos pessoais de cada um."
+    },
+    {
+      question: "Os bônus são enviados automaticamente?",
+      answer: "Sim! Após a confirmação do pagamento, você recebe imediatamente por e-mail o acesso ao guia completo e todos os bônus gratuitos."
     }
   ];
 
