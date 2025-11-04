@@ -6,6 +6,7 @@ import SolutionSection from "@/components/SolutionSection";
 import BenefitsGrid from "@/components/BenefitsGrid";
 import PricingPlans from "@/components/PricingPlans";
 import BonusSection from "@/components/BonusSection";
+import SocialProof from "@/components/SocialProof";
 import FAQSection from "@/components/FAQSection";
 import GuaranteeSection from "@/components/GuaranteeSection";
 import OfferPopup from "@/components/OfferPopup";
@@ -51,6 +52,7 @@ export default function Home() {
         <PricingPlans onSelectPlan={handleSelectPlan} />
       </div>
       <BonusSection />
+      <SocialProof />
       <FAQSection />
       <GuaranteeSection />
       <Footer />

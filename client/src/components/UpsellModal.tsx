@@ -37,10 +37,10 @@ export default function UpsellModal({ isOpen, onAccept, onDecline }: UpsellModal
               Leve o <span className="font-bold text-primary">Plano Premium Completo</span> com acesso vitalício, todos os bônus e muito mais por mais
             </p>
             <div className="text-5xl font-bold text-cta-orange mb-1" data-testid="text-upsell-price">
-              R$35,99
+              R$9,99
             </div>
             <p className="text-sm text-muted-foreground">
-              Total: R$45,99 (ao invés de R$279)
+              Total: R$19,99 (ao invés de R$279)
             </p>
           </div>
         </div>
