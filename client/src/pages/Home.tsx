@@ -1,4 +1,4 @@
-import { useRef } from "react";
+import { useRef, useState } from "react";
 import CountdownTimer from "@/components/CountdownTimer";
 import HeroSection from "@/components/HeroSection";
 import ProblemSection from "@/components/ProblemSection";
@@ -9,10 +9,12 @@ import BonusSection from "@/components/BonusSection";
 import FAQSection from "@/components/FAQSection";
 import GuaranteeSection from "@/components/GuaranteeSection";
 import OfferPopup from "@/components/OfferPopup";
+import UpsellModal from "@/components/UpsellModal";
 import Footer from "@/components/Footer";
 
 export default function Home() {
   const checkoutRef = useRef<HTMLDivElement>(null);
+  const [showUpsell, setShowUpsell] = useState(false);
 
   const scrollToCheckout = () => {
     checkoutRef.current?.scrollIntoView({ behavior: 'smooth' });
@@ -20,7 +22,22 @@ export default function Home() {
 
   const handleSelectPlan = (plan: string) => {
     console.log('Selected plan:', plan);
-    scrollToCheckout();
+    
+    if (plan === 'basico') {
+      setShowUpsell(true);
+    } else {
+      alert(`Plano ${plan} selecionado! Redirecionando para checkout...`);
+    }
+  };
+
+  const handleUpsellAccept = () => {
+    setShowUpsell(false);
+    alert('Plano Premium selecionado! Redirecionando para checkout com desconto...');
+  };
+
+  const handleUpsellDecline = () => {
+    setShowUpsell(false);
+    alert('Plano Básico confirmado! Redirecionando para checkout...');
   };
 
   return (
@@ -38,6 +55,11 @@ export default function Home() {
       <GuaranteeSection />
       <Footer />
       <OfferPopup onSelectPlan={handleSelectPlan} />
+      <UpsellModal 
+        isOpen={showUpsell}
+        onAccept={handleUpsellAccept}
+        onDecline={handleUpsellDecline}
+      />
     </div>
   );
 }
