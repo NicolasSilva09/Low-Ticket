@@ -40,18 +40,21 @@ export default function BenefitsGrid() {
           {benefits.map((benefit, index) => (
             <Card 
               key={index}
-              className="p-8 hover-elevate"
+              className="p-8 hover-elevate group relative overflow-hidden border-border"
               data-testid={`card-benefit-${index}`}
             >
-              <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center mb-4">
-                <benefit.icon className="w-6 h-6 text-primary" />
+              <div className="absolute inset-0 bg-gradient-to-br from-primary/5 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
+              <div className="relative">
+                <div className="w-16 h-16 rounded-xl bg-gradient-to-br from-primary/20 to-primary/10 border border-primary/20 flex items-center justify-center mb-6 shadow-sm">
+                  <benefit.icon className="w-8 h-8 text-primary" strokeWidth={1.5} />
+                </div>
+                <h3 className="text-2xl font-bold text-foreground mb-3" data-testid={`text-benefit-title-${index}`}>
+                  {benefit.title}
+                </h3>
+                <p className="text-muted-foreground text-lg leading-relaxed" data-testid={`text-benefit-desc-${index}`}>
+                  {benefit.description}
+                </p>
               </div>
-              <h3 className="text-xl font-bold text-foreground mb-2" data-testid={`text-benefit-title-${index}`}>
-                {benefit.title}
-              </h3>
-              <p className="text-muted-foreground" data-testid={`text-benefit-desc-${index}`}>
-                {benefit.description}
-              </p>
             </Card>
           ))}
         </div>

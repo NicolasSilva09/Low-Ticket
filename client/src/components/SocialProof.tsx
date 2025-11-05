@@ -89,33 +89,36 @@ export default function SocialProof() {
           {testimonials.map((testimonial, index) => (
             <Card 
               key={index}
-              className="p-6 hover-elevate"
+              className="p-6 hover-elevate group relative overflow-hidden border-border"
               data-testid={`testimonial-${index}`}
             >
-              <div className="flex items-center gap-3 mb-4">
-                <Avatar className="w-12 h-12 bg-primary/20 text-primary">
-                  <AvatarFallback className="bg-primary/10 text-primary font-semibold">
-                    {testimonial.initials}
-                  </AvatarFallback>
-                </Avatar>
-                <div>
-                  <div className="font-semibold text-foreground" data-testid={`testimonial-name-${index}`}>
-                    {testimonial.name}
+              <div className="absolute inset-0 bg-gradient-to-br from-primary/3 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
+              <div className="relative">
+                <div className="flex items-center gap-3 mb-4">
+                  <Avatar className="w-14 h-14 border-2 border-primary/20 shadow-sm">
+                    <AvatarFallback className="bg-gradient-to-br from-primary/20 to-primary/10 text-primary font-bold text-lg">
+                      {testimonial.initials}
+                    </AvatarFallback>
+                  </Avatar>
+                  <div className="flex-1">
+                    <div className="font-bold text-foreground text-lg" data-testid={`testimonial-name-${index}`}>
+                      {testimonial.name}
+                    </div>
+                    <div className="text-sm text-muted-foreground">{testimonial.location}</div>
                   </div>
-                  <div className="text-xs text-muted-foreground">{testimonial.location}</div>
+                  <CheckCircle2 className="w-6 h-6 text-success-green flex-shrink-0 drop-shadow-sm" />
                 </div>
-                <CheckCircle2 className="w-5 h-5 text-success-green ml-auto flex-shrink-0" />
+                
+                <div className="flex gap-1 mb-4">
+                  {[...Array(testimonial.rating)].map((_, i) => (
+                    <Star key={i} className="w-5 h-5 text-cta-orange drop-shadow-sm" fill="currentColor" />
+                  ))}
+                </div>
+                
+                <p className="text-foreground leading-relaxed" data-testid={`testimonial-text-${index}`}>
+                  "{testimonial.text}"
+                </p>
               </div>
-              
-              <div className="flex gap-1 mb-3">
-                {[...Array(testimonial.rating)].map((_, i) => (
-                  <Star key={i} className="w-4 h-4 text-cta-orange" fill="currentColor" />
-                ))}
-              </div>
-              
-              <p className="text-sm text-foreground leading-relaxed" data-testid={`testimonial-text-${index}`}>
-                "{testimonial.text}"
-              </p>
             </Card>
           ))}
         </div>

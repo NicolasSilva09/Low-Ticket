@@ -59,14 +59,21 @@ export default function PricingPlans({ onSelectPlan }: PricingPlansProps) {
           {plans.map((plan, index) => (
             <Card 
               key={plan.id}
-              className={`p-8 relative ${plan.popular ? 'border-2 border-cta-orange' : ''}`}
+              className={`p-8 relative overflow-hidden hover-elevate ${
+                plan.popular 
+                  ? 'border-2 border-cta-orange shadow-lg shadow-cta-orange/20 scale-105' 
+                  : 'border-border'
+              }`}
               data-testid={`card-plan-${index}`}
             >
               {plan.popular && (
-                <Badge className="absolute -top-3 left-1/2 -translate-x-1/2 bg-cta-orange text-cta-orange-foreground">
-                  <Star className="w-3 h-3 mr-1" fill="currentColor" />
-                  MAIS POPULAR
-                </Badge>
+                <>
+                  <div className="absolute inset-0 bg-gradient-to-br from-cta-orange/5 via-transparent to-transparent pointer-events-none" />
+                  <Badge className="absolute -top-3 left-1/2 -translate-x-1/2 bg-gradient-to-r from-cta-orange to-orange-600 text-white border-0 shadow-md">
+                    <Star className="w-3 h-3 mr-1" fill="currentColor" />
+                    MAIS POPULAR
+                  </Badge>
+                </>
               )}
               
               <div className="text-center mb-6">
@@ -92,13 +99,13 @@ export default function PricingPlans({ onSelectPlan }: PricingPlansProps) {
                 <p className="text-sm text-muted-foreground mt-1">Pagamento único</p>
               </div>
 
-              <div className="space-y-3 mb-8">
+              <div className="space-y-4 mb-8">
                 {plan.features.map((feature, fIndex) => (
                   <div key={fIndex} className="flex items-start gap-3" data-testid={`feature-${index}-${fIndex}`}>
-                    <div className="flex-shrink-0 w-5 h-5 rounded-full bg-success-green flex items-center justify-center mt-0.5">
-                      <Check className="w-3 h-3 text-white" />
+                    <div className="flex-shrink-0 w-6 h-6 rounded-full bg-gradient-to-br from-success-green to-green-600 flex items-center justify-center mt-0.5 shadow-sm">
+                      <Check className="w-4 h-4 text-white font-bold" strokeWidth={3} />
                     </div>
-                    <span className="text-sm text-foreground">{feature}</span>
+                    <span className="text-foreground leading-relaxed">{feature}</span>
                   </div>
                 ))}
               </div>

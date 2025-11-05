@@ -42,18 +42,21 @@ export default function BonusSection() {
           {bonuses.map((bonus, index) => (
             <Card 
               key={index}
-              className="p-6 text-center hover-elevate"
+              className="p-8 text-center hover-elevate relative overflow-hidden group border-border"
               data-testid={`card-bonus-${index}`}
             >
-              <div className="w-16 h-16 rounded-lg bg-cta-orange/10 flex items-center justify-center mx-auto mb-4">
-                <bonus.icon className="w-8 h-8 text-cta-orange" />
+              <div className="absolute inset-0 bg-gradient-to-br from-cta-orange/5 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
+              <div className="relative">
+                <div className="w-20 h-20 rounded-2xl bg-gradient-to-br from-cta-orange/20 to-cta-orange/10 border border-cta-orange/20 flex items-center justify-center mx-auto mb-6 shadow-md">
+                  <bonus.icon className="w-10 h-10 text-cta-orange" strokeWidth={1.5} />
+                </div>
+                <h3 className="text-xl font-bold text-foreground mb-3" data-testid={`text-bonus-title-${index}`}>
+                  {bonus.title}
+                </h3>
+                <p className="text-muted-foreground leading-relaxed" data-testid={`text-bonus-desc-${index}`}>
+                  {bonus.description}
+                </p>
               </div>
-              <h3 className="text-lg font-bold text-foreground mb-2" data-testid={`text-bonus-title-${index}`}>
-                {bonus.title}
-              </h3>
-              <p className="text-sm text-muted-foreground" data-testid={`text-bonus-desc-${index}`}>
-                {bonus.description}
-              </p>
             </Card>
           ))}
         </div>
